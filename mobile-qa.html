@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>okr-roadmap mobile QA wrapper (temporary)</title>
+<style>html,body{margin:0;padding:0;background:#e9e4d9}iframe{width:390px;height:945px;border:0;display:block;background:#fff}</style></head>
+<body><iframe id="f" title="mobile preview"></iframe>
+<script>
+  var to = (location.search.match(/[?&]to=([a-z]+)/) || [])[1] || '';
+  document.getElementById('f').src = './?v=3' + (to ? '#' + to : '');
+</script></body></html>
