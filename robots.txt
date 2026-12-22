@@ -1,0 +1,7 @@
+# robots.txt — Tool 05 90-Day Goal & OKR Roadmap (served at /okr-roadmap/robots.txt)
+# Crawlers read the host-level file at https://aniag8043-debug.github.io/robots.txt for this host;
+# this copy documents the tool's own sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://aniag8043-debug.github.io/okr-roadmap/sitemap.xml

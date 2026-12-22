@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>90-Day Goal &amp; OKR Roadmap — 2027 Quarterly OKR Builder (A4 PDF) — Naengsu Studio</title>
+<meta id="metaDesc" name="description" content="Free in-browser 90-day OKR roadmap builder: pick Q1–Q4 or any start date, set up to three Objectives and three Key Results each with progress sliders, owners, milestones and 12-week check-ins. One-click presets, one-page A4 print / PDF, JSON &amp; CSV export. Korean &amp; English. No sign-up.">
+<meta name="theme-color" content="#1c1a17">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://aniag8043-debug.github.io/okr-roadmap/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Naengsu Studio">
+<meta property="og:title" content="90-Day Goal &amp; OKR Roadmap — 2027 Quarterly OKR Builder (A4 PDF) — Naengsu Studio">
+<meta property="og:description" content="Set a 90-day quarter, up to three Objectives and three Key Results each. Progress sliders, owners, milestones, a 12-week Gantt checkpoint matrix, one-page A4 print and JSON / CSV export. Free, in-browser, EN · 한국어.">
+<meta property="og:url" content="https://aniag8043-debug.github.io/okr-roadmap/">
+<meta property="og:image" content="https://aniag8043-debug.github.io/okr-roadmap/assets/og-image-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="90-Day Goal &amp; OKR Roadmap — 2027 Quarterly OKR Builder (A4 PDF) — Naengsu Studio">
+<meta name="twitter:description" content="3 objectives · 9 key results · 12-week Gantt &amp; check-ins · Korean &amp; English live toggle · one-page A4 print / PDF · JSON &amp; CSV.">
+<meta name="twitter:image" content="https://aniag8043-debug.github.io/okr-roadmap/assets/og-image-1200x630.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "90-Day Goal & OKR Roadmap Builder — 2027 Quarterly OKR Planner",
+  "alternateName": "90일 목표·OKR 로드맵 빌더 — 2027 분기 OKR 플래너",
+  "url": "https://aniag8043-debug.github.io/okr-roadmap/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any (modern browser)",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": ["en", "ko"],
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "featureList": [
+    "90-day quarter setup — Q1 to Q4 quick select or any start date",
+    "Up to 3 Objectives with 3 Key Results each",
+    "Progress % sliders, owner, milestone and start / end week per Key Result",
+    "Overall achievement summary bar and a 12-week Gantt / weekly checkpoint matrix",
+    "Three one-click example presets: employee work results, creator and side hustle, growth and health",
+    "English and Korean live toggle",
+    "Clean one-page A4 print / Save as PDF",
+    "JSON and CSV export, localStorage autosave"
+  ],
+  "publisher": {"@type": "Organization", "name": "Naengsu Studio", "url": "https://aniag8043-debug.github.io/"}
+}
+</script>
+<style>
+  @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrainsMono-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+
+  :root {
+    --paper: #f8f5ee;
+    --paper-deep: #f0ebe0;
+    --card: #fffdf8;
+    --ink: #1d1b18;
+    --ink-soft: #3b372f;
+    --muted: #6d665a;
+    --line: #e4dccd;
+    --line-strong: #d3c8b3;
+    --sage: #4f6248;
+    --sage-deep: #3c4c37;
+    --sage-soft: #e8ede3;
+    --gold: #9a7434;
+    --gold-soft: #f5ecd9;
+    --blush: #f7e7e5;
+    --blush-ink: #984a53;
+    --dark: #1c1a17;
+    --cream: #f3ecdd;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 1px 2px rgba(29, 27, 24, .04), 0 14px 34px -22px rgba(29, 27, 24, .35);
+    --shadow-lift: 0 2px 4px rgba(29, 27, 24, .05), 0 24px 44px -24px rgba(29, 27, 24, .42);
+    --serif: "EB Garamond", "Iowan Old Style", "Apple Garamond", Georgia, "Nanum Myeongjo", "Noto Serif KR", serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --wrap: 1120px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3 { letter-spacing: -.025em; }
+  html[lang="ko"] h1 { line-height: 1.16; max-width: 16.5em; }
+  html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3, html[lang="ko"] p, html[lang="ko"] li,
+  html[lang="ko"] label, html[lang="ko"] button, html[lang="ko"] a { word-break: keep-all; overflow-wrap: break-word; }
+  html[lang="ko"] .so-title, html[lang="ko"] .kr-title, html[lang="ko"] .sheet-kicker, html[lang="ko"] .mx-title,
+  html[lang="ko"] .obj-title, html[lang="ko"] .kr-text { word-break: keep-all; overflow-wrap: break-word; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+  code { font-family: var(--mono); font-size: .92em; letter-spacing: .01em; }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid var(--sage); outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: var(--gold-soft); }
+  .sr-only { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; background: var(--dark); color: var(--cream); padding: 10px 16px; border-radius: 0 0 10px 0; }
+  .skip-link:focus { left: 0; }
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+
+  /* ---------- Launch band ---------- */
+  .launch { display: block; background: linear-gradient(90deg, #1c1a17 0%, #262d23 55%, #1c1a17 100%); color: var(--cream); text-decoration: none; border-bottom: 1px solid #2f3a2c; }
+  .launch:hover { background: linear-gradient(90deg, #1f1d1a 0%, #2c3528 55%, #1f1d1a 100%); }
+  .launch-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px; padding: 11px 28px; text-align: center; font-size: 14px; font-weight: 500; letter-spacing: .01em; }
+  .launch-code { display: inline-flex; align-items: center; gap: 7px; color: #d8c496; }
+  .launch-code code { background: rgba(216, 196, 150, .14); border: 1px solid rgba(216, 196, 150, .5); color: #f1e3c2; padding: 2px 9px; border-radius: 999px; font-size: 12.5px; letter-spacing: .06em; }
+  .launch-arrow { color: #d8c496; transition: transform .2s ease; }
+  .launch:hover .launch-arrow { transform: translateX(3px); }
+
+  /* ---------- Header ---------- */
+  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(248, 245, 238, .88); -webkit-backdrop-filter: saturate(140%) blur(12px); backdrop-filter: saturate(140%) blur(12px); border-bottom: 1px solid var(--line); }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 66px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); flex: none; }
+  .brand-mark { width: 30px; height: 30px; flex: none; border-radius: 9px; }
+  .brand-name { font-family: var(--serif); font-weight: 500; font-size: 22px; letter-spacing: .01em; line-height: 1; white-space: nowrap; }
+  .brand-ko { font-size: 12px; color: var(--muted); letter-spacing: .06em; margin-left: 1px; white-space: nowrap; }
+  .tool-badge { font-size: 10.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--sage-deep); background: var(--sage-soft); border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+  .nav { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 500; margin-left: auto; }
+  .nav a { text-decoration: none; color: var(--ink-soft); padding: 6px 0; border-bottom: 1.5px solid transparent; transition: color .18s ease, border-color .18s ease; white-space: nowrap; }
+  .nav a:hover { color: var(--sage-deep); border-color: var(--sage); }
+  .nav .nav-hub { color: var(--sage-deep); font-weight: 600; }
+  .lang-toggle { display: inline-flex; border: 1.5px solid var(--line-strong); border-radius: 999px; padding: 2px; background: var(--card); flex: none; }
+  .lang-toggle button { appearance: none; border: 0; background: transparent; font-family: var(--sans); font-size: 12.5px; font-weight: 600; color: var(--muted); padding: 5px 11px; border-radius: 999px; cursor: pointer; line-height: 1.2; }
+  .lang-toggle button[aria-pressed="true"] { background: var(--dark); color: var(--cream); }
+  .lang-toggle button:hover:not([aria-pressed="true"]) { color: var(--ink); }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: 62px 28px 40px; }
+  .eyebrow, .kicker { margin: 0 0 14px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--sage-deep); }
+  .hero .eyebrow { display: inline-flex; align-items: center; gap: 10px; }
+  .hero .eyebrow::before { content: ""; width: 26px; height: 1.5px; background: var(--gold); display: inline-block; }
+  h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.5rem, 5.8vw, 4.1rem); line-height: 1.05; letter-spacing: -.012em; margin: 0 0 20px; max-width: 19ch; text-wrap: balance; }
+  h1 em { font-style: italic; color: var(--sage-deep); }
+  .lede { font-size: clamp(1.02rem, 1.5vw, 1.16rem); color: var(--ink-soft); max-width: 68ch; margin: 0 0 24px; }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+  .hero-pill { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 500; color: var(--ink-soft); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; }
+  .hero-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--sage); }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 999px; font-family: var(--sans); font-size: 15px; font-weight: 600; letter-spacing: .005em; text-decoration: none; border: 1.5px solid transparent; cursor: pointer; transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease, color .16s ease, border-color .16s ease; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+  .btn-dark { background: var(--dark); color: var(--cream); box-shadow: 0 10px 22px -14px rgba(28, 26, 23, .8); }
+  .btn-dark:hover { background: #2b3327; }
+  .btn-outline { background: transparent; border-color: var(--line-strong); color: var(--ink); }
+  .btn-outline:hover { border-color: var(--sage); color: var(--sage-deep); background: rgba(79, 98, 72, .05); }
+  .btn-gold { background: var(--gold); color: #241c0f; box-shadow: 0 12px 24px -14px rgba(0, 0, 0, .8); padding: 10px 16px; font-size: 13.5px; white-space: nowrap; }
+  .btn-gold:hover { background: #e2c37e; }
+  .btn-buy { background: var(--sage-deep); color: #f5f2e9; padding: 11px 18px; font-size: 14px; box-shadow: 0 10px 20px -14px rgba(60, 76, 55, .9); white-space: nowrap; }
+  .btn-buy:hover { background: #334230; }
+  .btn-block { width: 100%; }
+  .btn-sm { padding: 9px 16px; font-size: 13px; }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 34px 0 26px; scroll-margin-top: 70px; }
+  .section-head { max-width: 800px; margin-bottom: 22px; }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.09; letter-spacing: -.01em; margin: 0 0 12px; text-wrap: balance; }
+  h2 em { font-style: italic; color: var(--sage-deep); }
+  .section-sub { margin: 0; color: var(--muted); font-size: 16px; max-width: 68ch; }
+
+  .pill { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; font-size: 13px; font-weight: 600; letter-spacing: .01em; background: var(--gold-soft); color: #6f511d; border: 1px solid #e6d3ad; padding: 5px 12px; border-radius: 999px; white-space: nowrap; }
+  .pill code { font-size: 12px; letter-spacing: .06em; }
+
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+  .ad-slot { margin: 6px auto 4px; }
+  .ad-slot:empty { display: none; }
+
+  /* ---------- 01 · Builder ---------- */
+  .tracker-grid { display: grid; grid-template-columns: minmax(0, 436px) minmax(0, 1fr); gap: 22px; align-items: start; }
+  .controls { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 20px; }
+  .field-group { display: flex; flex-direction: column; min-width: 0; }
+  .group-label { margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--sage-deep); }
+  .field-label { display: block; margin: 0 0 5px; font-size: 12px; font-weight: 600; color: var(--ink-soft); }
+  .field-label .opt { font-weight: 500; color: var(--muted); margin-left: 4px; }
+
+  .q-row { display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 8px; margin-bottom: 8px; }
+  .quarter-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .quarter-btn { appearance: none; border: 1.5px solid var(--line); background: var(--paper); border-radius: 12px; padding: 8px 4px 7px; text-align: center; cursor: pointer; display: flex; flex-direction: column; gap: 1px; font-family: var(--sans); color: var(--ink); transition: border-color .15s, background .15s, box-shadow .15s; }
+  .quarter-btn:hover { border-color: var(--line-strong); background: var(--card); }
+  .quarter-btn[aria-pressed="true"] { border-color: var(--sage-deep); background: var(--sage-soft); box-shadow: inset 0 0 0 1px var(--sage-deep); }
+  .q-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .q-range { font-size: 10px; color: var(--muted); line-height: 1.25; white-space: nowrap; }
+  .range-note { margin: 8px 0 0; font-size: 12.5px; color: var(--sage-deep); font-weight: 500; line-height: 1.45; }
+  .prep-row { margin-top: 10px; }
+
+  .preset-grid { display: grid; grid-template-columns: 1fr; gap: 7px; }
+  .preset-btn { appearance: none; border: 1.5px solid var(--line); background: var(--paper); border-radius: 13px; padding: 9px 11px; text-align: left; cursor: pointer; display: flex; align-items: center; gap: 10px; font-family: var(--sans); color: var(--ink); transition: border-color .15s, background .15s, box-shadow .15s; }
+  .preset-btn:hover { border-color: var(--line-strong); background: var(--card); }
+  .preset-btn[aria-pressed="true"] { border-color: var(--sage-deep); background: var(--sage-soft); box-shadow: inset 0 0 0 1px var(--sage-deep); }
+  .p-icon { width: 30px; height: 30px; flex: none; display: grid; place-items: center; border-radius: 9px; background: var(--card); border: 1px solid var(--line); color: var(--sage-deep); }
+  .preset-btn[aria-pressed="true"] .p-icon { background: var(--card); border-color: var(--sage); }
+  .p-icon svg { width: 17px; height: 17px; }
+  .p-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .p-name { font-weight: 600; font-size: 13.5px; line-height: 1.25; }
+  .p-blurb { font-size: 11px; color: var(--muted); line-height: 1.3; }
+
+  .text-input, .text-area, .select-input { width: 100%; font-family: var(--sans); font-size: 14px; color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 10px; padding: 8px 11px; line-height: 1.4; }
+  .select-input { appearance: none; -webkit-appearance: none; padding-right: 26px; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 14px) 50%, calc(100% - 9px) 50%; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+  .text-input::placeholder { color: #a79e8d; }
+  .text-input:focus, .select-input:focus { outline: none; border-color: var(--sage); box-shadow: 0 0 0 3px rgba(79, 98, 72, .14); }
+  .brush-hint { margin: 9px 0 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+  /* objectives & KRs */
+  .obj-head-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+  .obj-head-row .group-label { margin: 0; }
+  .obj-count { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .04em; white-space: nowrap; }
+  .obj-list { display: flex; flex-direction: column; gap: 12px; }
+  .obj-card { border: 1px solid var(--line); border-radius: 14px; background: var(--paper); padding: 12px 12px 12px; display: flex; flex-direction: column; gap: 9px; }
+  .obj-head { display: flex; align-items: center; gap: 8px; }
+  .obj-badge { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 30px; padding: 0 7px; border-radius: 9px; background: var(--sage-deep); color: var(--cream); font-family: var(--mono); font-size: 12px; letter-spacing: .03em; }
+  .obj-title { font-weight: 600; }
+  .icon-btn { appearance: none; flex: none; width: 30px; height: 30px; border-radius: 9px; border: 1px solid var(--line-strong); background: var(--card); color: var(--muted); font-size: 17px; line-height: 1; cursor: pointer; }
+  .icon-btn:hover { border-color: var(--blush-ink); color: var(--blush-ink); background: var(--blush); }
+  .kr-card { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 10px 10px 11px; display: flex; flex-direction: column; gap: 8px; }
+  .kr-head { display: flex; align-items: center; gap: 8px; }
+  .kr-badge { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 38px; height: 28px; padding: 0 6px; border-radius: 8px; background: var(--sage-soft); color: var(--sage-deep); font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: .03em; }
+  .kr-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .kr-grid3 { display: grid; grid-template-columns: 74px 74px minmax(0, 1fr); gap: 8px; align-items: end; }
+  .prog-pick { min-width: 0; }
+  .prog-out { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--ink); margin-left: 3px; }
+  .kr-range { width: 100%; accent-color: var(--sage-deep); margin: 6px 0 0; cursor: pointer; }
+  .add-obj { align-self: flex-start; margin-top: 10px; }
+  .add-obj:disabled { opacity: .4; cursor: not-allowed; }
+
+  .mini-btn { appearance: none; border: 1px solid var(--line-strong); background: transparent; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; font-weight: 600; color: var(--ink-soft); cursor: pointer; font-family: var(--sans); transition: border-color .15s, color .15s, background .15s; }
+  .mini-btn:hover:not(:disabled) { border-color: var(--sage); color: var(--sage-deep); background: rgba(79, 98, 72, .05); }
+  .field-tools { display: flex; gap: 6px; flex-wrap: wrap; }
+  .controls-foot { border-top: 1px solid var(--line); padding-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .save-note { margin: 0; font-size: 12.5px; color: var(--sage-deep); font-weight: 500; }
+
+  .preview-col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .preview-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 13px 18px; box-shadow: var(--shadow); }
+  .preview-kicker { margin: 0 0 2px; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--sage-deep); font-weight: 600; }
+  .preview-meta { margin: 0; font-size: 13px; color: var(--muted); font-weight: 500; }
+  .preview-meta strong { color: var(--ink-soft); font-weight: 600; }
+  .preview-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  /* ---------- The OKR sheet ---------- */
+  .sheet { background: var(--card); border: 1px solid var(--line-strong); border-radius: var(--radius); box-shadow: var(--shadow-lift); padding: 26px 28px 16px; position: relative; overflow: hidden; }
+  .sheet-accent { position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--sage-deep); }
+  .sheet-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  .sheet-brand { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .sheet-kicker { font-family: var(--serif); font-size: 25px; font-weight: 500; letter-spacing: -.01em; line-height: 1.1; }
+  .sheet-tool { font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; color: var(--gold); }
+  .sheet-tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+  .sheet-tag { font-size: 10.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--sage-deep); background: var(--sage-soft); padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+  .sheet-tag.gold { color: #6f511d; background: var(--gold-soft); }
+  .sheet-by { display: flex; gap: 8px; align-items: baseline; padding: 9px 0 0; font-size: 12px; color: var(--ink-soft); min-height: 26px; }
+  .sheet-by .k { font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .sheet-by .v { font-weight: 500; overflow-wrap: anywhere; }
+  .sheet-by .v.is-empty { color: var(--muted); font-style: italic; font-weight: 400; }
+
+  .sheet-summary { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0 14px; border-bottom: 2px solid var(--ink); }
+  .sum-num { display: flex; flex-direction: column; gap: 1px; min-width: 96px; }
+  .sum-pct { font-family: var(--serif); font-weight: 500; font-size: 46px; line-height: .95; letter-spacing: -.02em; color: var(--ink); }
+  .sum-label { font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--sage-deep); }
+  .sum-main { min-width: 0; }
+  .sum-bar { height: 12px; border-radius: 999px; background: var(--paper-deep); border: 1px solid var(--line); overflow: hidden; }
+  .sum-bar > span { display: block; height: 100%; background: linear-gradient(90deg, var(--sage) 0%, var(--sage-deep) 100%); border-radius: 999px; transition: width .25s ease; }
+  .sum-meta { margin: 7px 0 0; font-size: 12px; color: var(--muted); }
+
+  .sheet-objs { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 2px; }
+  .sheet-obj { display: flex; flex-direction: column; gap: 3px; }
+  .so-head { display: flex; align-items: baseline; gap: 8px; padding-bottom: 3px; border-bottom: 1px solid var(--line); }
+  .o-badge { flex: none; align-self: center; display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 22px; padding: 0 6px; border-radius: 6px; background: var(--dark); color: var(--cream); font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; }
+  .so-title { flex: 1; min-width: 0; margin: 0; font-family: var(--serif); font-weight: 500; font-size: 18px; line-height: 1.25; letter-spacing: -.005em; overflow-wrap: anywhere; }
+  .so-title.is-placeholder { color: var(--muted); font-style: italic; font-weight: 400; }
+  .so-pct { flex: none; font-family: var(--serif); font-size: 19px; font-weight: 500; line-height: 1; color: var(--sage-deep); }
+  .kr-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+  .kr-line { display: grid; grid-template-columns: 38px minmax(0, 1fr) 108px; gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1px dotted var(--line); }
+  .kr-line:last-child { border-bottom: 0; }
+  .kr-code { font-family: var(--mono); font-size: 10.5px; font-weight: 600; color: var(--sage-deep); letter-spacing: .03em; }
+  .kr-main { min-width: 0; }
+  .kr-title { margin: 0; font-size: 13px; font-weight: 500; line-height: 1.35; color: var(--ink); overflow-wrap: anywhere; }
+  .kr-title.is-placeholder { color: var(--muted); font-style: italic; font-weight: 400; }
+  .kr-meta { margin: 1px 0 0; font-size: 10.5px; color: var(--muted); line-height: 1.4; display: flex; flex-wrap: wrap; gap: 0 10px; }
+  .kr-meta .km-k { color: var(--muted); }
+  .kr-prog { display: flex; flex-direction: column; gap: 3px; align-items: stretch; }
+  .kr-pct { font-family: var(--mono); font-size: 11px; color: var(--ink-soft); text-align: right; }
+  .kr-bar { display: block; height: 6px; border-radius: 999px; background: var(--paper-deep); border: 1px solid var(--line); overflow: hidden; }
+  .kr-bar i { display: block; height: 100%; background: var(--sage); border-radius: 999px; }
+
+  .mx { padding: 12px 0 0; margin-top: 4px; border-top: 2px solid var(--ink); }
+  .mx-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-bottom: 6px; }
+  .mx-title { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 18px; line-height: 1.2; }
+  .mx-legend { display: inline-flex; align-items: center; gap: 5px; font-size: 10.5px; color: var(--muted); }
+  .mx-legend .lg { margin-left: 4px; }
+  .lg { display: inline-block; width: 11px; height: 11px; border-radius: 3px; }
+  .lg-bar { background: var(--sage-soft); border: 1px solid #cfd8c7; }
+  .lg-on { background: var(--sage-deep); color: var(--cream); text-align: center; line-height: 11px; font-size: 8px; font-weight: 700; }
+  .mx-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .mx-table { width: 100%; border-collapse: separate; border-spacing: 2px; table-layout: fixed; min-width: 560px; }
+  .mx-table th, .mx-table td { padding: 0; }
+  .mx-table thead th { font-weight: 600; font-size: 9.5px; color: var(--sage-deep); text-align: center; padding: 0 0 4px; vertical-align: bottom; line-height: 1.2; }
+  .mx-table thead th .wk { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .02em; }
+  .mx-table thead th .wd { display: block; font-size: 8.5px; font-weight: 500; color: var(--muted); }
+  .mx-table thead th.mx-label { text-align: left; font-size: 8.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-left: 2px; }
+  .mx-rowlabel { text-align: left; font-family: var(--mono); font-size: 9.5px; font-weight: 600; color: var(--ink-soft); white-space: nowrap; padding-right: 2px; }
+  .mx-cellwrap { text-align: center; }
+  .mx-cell { appearance: none; width: 100%; height: 18px; border: 1px solid transparent; padding: 0; margin: 0; border-radius: 4px; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: var(--sans); font-size: 10px; line-height: 1; color: var(--cream); transition: background .12s; }
+  .mx-cell:hover { background: var(--paper-deep); }
+  .mx-cell.out-span { border: 1px dashed var(--line); }
+  .mx-cell.in-span { background: var(--sage-soft); }
+  .mx-cell.in-span:hover { background: #dbe4d4; }
+  .mx-cell.span-start { border-top-left-radius: 7px; border-bottom-left-radius: 7px; }
+  .mx-cell.span-end { border-top-right-radius: 7px; border-bottom-right-radius: 7px; }
+  .mx-cell.is-on, .mx-cell.is-on:hover { background: var(--sage-deep); }
+  .mx-cell .mk { opacity: 0; font-size: 10px; font-weight: 700; }
+  .mx-cell.is-on .mk { opacity: 1; }
+
+  .sheet-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 10px; color: var(--muted); letter-spacing: .04em; }
+
+  /* ---------- Side / stats / how ---------- */
+  .side-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+  .side-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px 18px; box-shadow: var(--shadow); }
+  .side-card h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 1.2; margin: 0 0 6px; }
+  .week-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 10px 0 4px; }
+  .week-stats > div { padding: 10px 6px 9px; text-align: center; border-right: 1px solid var(--line); }
+  .week-stats > div:last-child { border-right: 0; }
+  .stat-num { display: block; font-family: var(--serif); font-size: 23px; line-height: 1.1; color: var(--ink); }
+  .stat-label { font-size: 10px; color: var(--muted); letter-spacing: .05em; text-transform: uppercase; }
+  .steps { margin: 8px 0 10px; padding-left: 18px; display: grid; gap: 6px; font-size: 13px; color: var(--ink-soft); line-height: 1.5; }
+  .steps li::marker { color: var(--gold); font-family: var(--mono); font-size: 12px; }
+  .fine-print { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+  /* ---------- Done CTA ribbon ---------- */
+  .done-cta { margin-top: 4px; padding: 20px 24px; border-radius: var(--radius); background: linear-gradient(135deg, var(--sage-deep) 0%, var(--dark) 100%); color: var(--cream); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; box-shadow: var(--shadow); }
+  .done-copy { max-width: 60ch; }
+  .done-title { margin: 0 0 3px; font-family: var(--serif); font-size: 23px; font-weight: 500; line-height: 1.2; }
+  .done-sub { margin: 0; font-size: 13px; color: #cfc8b7; line-height: 1.55; }
+  .done-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .done-cta .btn-outline { border-color: rgba(243, 236, 221, .38); color: var(--cream); }
+  .done-cta .btn-outline:hover { border-color: #d8c496; color: #f1e3c2; background: rgba(216, 196, 150, .08); }
+
+  /* ---------- 02 · Resources ---------- */
+  .res-group-title { font-family: var(--serif); font-weight: 500; font-size: 25px; line-height: 1.2; margin: 26px 0 14px; }
+  .res-group-title:first-of-type { margin-top: 0; }
+  .res-group-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 26px 0 14px; }
+  .res-group-head .res-group-title { margin: 0; }
+
+  .grid-free { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .res-card { padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 8px; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .res-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); border-color: var(--line-strong); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--sage-deep); background: var(--sage-soft); border-radius: 999px; padding: 4px 10px; white-space: nowrap; width: fit-content; }
+  .tag.gold { color: #6f511d; background: var(--gold-soft); }
+  .res-card h3 { font-family: var(--serif); font-weight: 500; font-size: 21px; line-height: 1.18; margin: 1px 0 0; letter-spacing: -.005em; }
+  .res-card p { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.55; flex: 1; }
+  .card-cta { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 13.5px; font-weight: 600; color: var(--sage-deep); text-decoration: none; border-bottom: 1.5px solid transparent; padding-bottom: 2px; width: fit-content; transition: border-color .18s ease; }
+  .card-cta:hover { border-color: var(--sage); }
+  .card-cta .arr { transition: transform .18s ease; }
+  .card-cta:hover .arr { transform: translateX(3px); }
+
+  .grid-paid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .product { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .product:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); border-color: var(--line-strong); }
+  .product-media { position: relative; aspect-ratio: 16 / 9; background: var(--paper-deep); overflow: hidden; }
+  .product-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+  .product:hover .product-media img { transform: scale(1.025); }
+  .sale-flag { position: absolute; top: 12px; left: 12px; display: inline-flex; align-items: center; gap: 6px; background: var(--dark); color: #f1e3c2; font-size: 11px; font-weight: 600; letter-spacing: .06em; padding: 5px 10px; border-radius: 999px; }
+  .product-body { padding: 18px 20px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .product h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 1.14; margin: 2px 0 0; letter-spacing: -.005em; }
+  .product .sub { margin: 0; font-size: 12.5px; color: var(--muted); }
+  .product .desc { margin: 0; font-size: 13.5px; color: var(--ink-soft); line-height: 1.55; flex: 1; }
+  .product-cta { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; }
+  .price s { color: var(--muted); font-size: 14px; }
+  .price .now { font-family: var(--serif); font-weight: 500; font-size: 28px; line-height: 1; color: var(--ink); }
+  .off { font-size: 10.5px; font-weight: 600; letter-spacing: .06em; color: #8a3f48; background: var(--blush); padding: 3px 8px; border-radius: 999px; }
+  .auto-note { margin: 0; font-size: 11px; color: var(--muted); }
+  .auto-note code { color: var(--sage-deep); }
+
+  .product-bundle { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); background: linear-gradient(135deg, #1d3027 0%, #121a16 100%); border-color: #2f4438; color: var(--cream); }
+  .product-bundle:hover { border-color: #56735f; }
+  .product-bundle .product-media { background: #0e1613; align-self: center; }
+  .product-bundle .sale-flag { background: var(--gold); color: #241c0f; letter-spacing: .07em; }
+  .product-bundle .product-body { padding: 24px 28px 22px; gap: 10px; }
+  .product-bundle h3 { color: var(--cream); font-size: 32px; margin-top: 0; }
+  .product-bundle .sub { color: #d3c5a2; font-size: 13.5px; }
+  .product-bundle .desc { color: #dcd6c4; font-size: 14px; }
+  .product-bundle .product-cta { border-top-color: rgba(243, 236, 221, .18); }
+  .product-bundle .price s { color: #a8a491; font-size: 15px; }
+  .product-bundle .price .now { color: var(--cream); font-size: 40px; }
+  .product-bundle .off { background: var(--gold); color: #241c0f; }
+  .product-bundle .btn-buy { background: var(--gold); color: #241c0f; box-shadow: 0 12px 24px -14px rgba(0, 0, 0, .8); }
+  .product-bundle .btn-buy:hover { background: #e2c37e; }
+  .product-bundle .auto-note { color: #b6b2a0; }
+  .product-bundle .auto-note code { color: var(--gold); }
+  .store-more { margin: 14px 0 0; text-align: right; }
+  .store-more a { color: var(--sage-deep); font-size: 14px; font-weight: 600; text-decoration: none; border-bottom: 1.5px solid transparent; padding-bottom: 2px; }
+  .store-more a:hover { border-color: var(--sage); }
+
+  .grid-books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
+  .book-col { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px 20px; box-shadow: var(--shadow); }
+  .book-col-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+  .book-col h3 { font-family: var(--serif); font-weight: 500; font-size: 25px; line-height: 1.1; margin: 0; }
+  .book-col .book-sub { margin: 0 0 14px; font-size: 12.5px; color: var(--muted); }
+  .book-col .book-sub a { color: var(--sage-deep); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+  .status { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; font-size: 10.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; border: 1px solid; }
+  .status.live { color: #2f5a36; background: #e3f0e2; border-color: #bfd8bd; }
+  .book-list { list-style: none; margin: 0; padding: 0; }
+  .book-list li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .book-list li:first-child { border-top: 0; padding-top: 2px; }
+  .book-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .book-title { margin: 0; font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.4; }
+  .book-title a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+  .book-title a:hover { color: var(--sage-deep); text-decoration-color: var(--sage); }
+  .book-price { font-family: var(--serif); font-weight: 500; font-size: 19px; white-space: nowrap; color: var(--ink); }
+  .book-meta { display: flex; flex-wrap: wrap; gap: 5px 9px; align-items: center; margin-top: 5px; font-size: 12px; color: var(--muted); }
+  .fmt { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: var(--paper-deep); color: var(--ink-soft); }
+  .fmt.kindle { background: var(--sage-soft); color: var(--sage-deep); }
+  .fmt.paper { background: var(--gold-soft); color: #6f511d; }
+  .book-buy { display: inline-flex; align-items: center; gap: 5px; margin-top: 7px; padding: 5px 12px; border-radius: 999px; background: var(--dark); color: var(--cream); font-size: 11.5px; font-weight: 600; letter-spacing: .01em; text-decoration: none; }
+  .book-buy:hover { background: #2b3327; }
+  .book-buy.shop { background: transparent; color: var(--sage-deep); border: 1px solid var(--line-strong); }
+  .book-buy.shop:hover { border-color: var(--sage); background: rgba(79, 98, 72, .05); }
+  .books-note { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); }
+
+  .store-band { margin-top: 22px; padding: 22px 26px; border-radius: var(--radius); background: var(--dark); color: var(--cream); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+  .store-band p { margin: 0; }
+  .store-band .store-title { font-family: var(--serif); font-size: 24px; font-weight: 500; line-height: 1.2; margin-bottom: 4px; }
+  .store-band .store-sub { font-size: 13.5px; color: #c9c1b0; max-width: 62ch; }
+  .store-band .btn-outline { border-color: rgba(243, 236, 221, .35); color: var(--cream); }
+  .store-band .btn-outline:hover { border-color: #d8c496; color: #f1e3c2; background: rgba(216, 196, 150, .08); }
+
+  /* ---------- Quiet CTA strip ---------- */
+  .quiet-cta { margin-top: 26px; padding: 18px 4px 2px; border-top: 1px solid var(--line); }
+  .quiet-title { margin: 0 0 8px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .quiet-links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; }
+  .quiet-links a { color: var(--muted); text-decoration: none; border-bottom: 1.5px solid transparent; padding-bottom: 1px; transition: color .15s, border-color .15s; }
+  .quiet-links a:hover { color: var(--sage-deep); border-color: var(--sage); }
+
+  /* ---------- Footer ---------- */
+  .site-footer { margin-top: 50px; background: var(--paper-deep); border-top: 1px solid var(--line); padding: 44px 0 28px; }
+  .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .footer-brand p { margin: 12px 0 0; max-width: 52ch; font-size: 13.5px; color: var(--muted); }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; align-content: start; font-size: 13.5px; font-weight: 500; }
+  .footer-links a { text-decoration: none; color: var(--ink-soft); border-bottom: 1.5px solid transparent; padding-bottom: 2px; }
+  .footer-links a:hover { color: var(--sage-deep); border-color: var(--sage); }
+  .ai-note { margin: 22px 0 16px; padding: 15px 18px; border-radius: var(--radius-sm); background: var(--card); border: 1px solid var(--line); font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  .ai-note strong { color: var(--ink-soft); font-weight: 600; }
+  .privacy-note { margin: 0 0 18px; font-size: 12.5px; color: var(--muted); }
+  .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 18px; font-size: 12px; color: var(--muted); }
+
+  /* ---------- Toast ---------- */
+  .toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 16px); background: var(--dark); color: var(--cream); font-size: 13.5px; font-weight: 500; padding: 11px 18px; border-radius: 999px; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .7); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 90; max-width: calc(100vw - 32px); text-align: center; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1020px) {
+    .tracker-grid { grid-template-columns: 1fr; }
+    .side-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-free { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-paid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .product-bundle { grid-template-columns: 1fr; }
+    .grid-books { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 860px) {
+    .nav { gap: 15px; font-size: 13.5px; }
+    .brand-ko { display: none; }
+    .tool-badge { display: none; }
+  }
+  @media (max-width: 720px) {
+    .wrap { padding: 0 20px; }
+    .hero { padding: 40px 20px 30px; }
+    .header-inner { min-height: 58px; gap: 10px; }
+    .brand-mark { width: 28px; height: 28px; }
+    .brand-name { font-size: 20px; }
+    .nav { display: none; }
+    .launch-inner { padding: 10px 16px; font-size: 12.5px; gap: 4px 10px; }
+    .grid-free { grid-template-columns: 1fr; }
+    .grid-paid { grid-template-columns: 1fr; }
+    .product-bundle .product-body { padding: 20px 20px 18px; }
+    .product-bundle h3 { font-size: 27px; }
+    .res-card { padding: 18px 18px 16px; }
+    .controls { padding: 18px 16px 20px; }
+    .side-grid { grid-template-columns: 1fr; }
+    .sheet { padding: 20px 16px 12px; }
+    .sheet-kicker { font-size: 21px; }
+    .sum-pct { font-size: 38px; }
+    .kr-line { grid-template-columns: 32px minmax(0, 1fr); row-gap: 4px; }
+    .kr-prog { grid-column: 2; flex-direction: row; align-items: center; gap: 8px; }
+    .kr-pct { text-align: left; min-width: 34px; }
+    .kr-bar { flex: 1; }
+    .book-col { padding: 18px 18px 16px; }
+    .store-band { padding: 20px; }
+    .done-cta { padding: 18px 18px; }
+    .q-row { grid-template-columns: 1fr 1fr; }
+    .kr-grid3 { grid-template-columns: 1fr 1fr; }
+    .kr-grid3 .prog-pick { grid-column: 1 / -1; }
+  }
+  @media (max-width: 420px) {
+    .btn { padding: 12px 18px; }
+    .hero-cta .btn { width: 100%; }
+    .product-cta .btn-buy { width: 100%; }
+    .preview-actions { width: 100%; }
+    .preview-actions .btn { flex: 1 1 auto; }
+    .kr-grid2 { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+  }
+
+  /* ---------- Print: only the OKR sheet, clean A4 ---------- */
+  @media print {
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    html, body { background: #fff !important; }
+    body { font-size: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .launch, .site-header, .hero, .section-head, .controls, .preview-top, .side-grid, .done-cta, #resources, .site-footer, .ad-slot, .toast, .skip-link { display: none !important; }
+    #main, #builder, #builder .wrap, .tracker-grid, .preview-col { padding: 0 !important; margin: 0 !important; max-width: none !important; display: block !important; }
+    section.block { padding: 0 !important; }
+    .preview-col { gap: 0 !important; }
+    .sheet { border: 0 !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 !important; width: 100%; overflow: visible !important; background: #fff !important; page-break-inside: avoid; break-inside: avoid; }
+    .sheet-accent { height: 2.2mm; }
+    .sheet-top { padding-bottom: 2.2mm; }
+    .sheet-kicker { font-size: 17pt; }
+    .sheet-tool { font-size: 7.5pt; }
+    .sheet-tag { font-size: 7.5pt; padding: .5mm 2mm; }
+    .sheet-by { font-size: 8.5pt; padding-top: 1.8mm; min-height: 0; }
+    .sheet-by .k { font-size: 6.8pt; }
+    .sheet-summary { padding: 2.6mm 0 2.8mm; gap: 5mm; }
+    .sum-num { min-width: 22mm; }
+    .sum-pct { font-size: 27pt; }
+    .sum-label { font-size: 6.8pt; }
+    .sum-bar { height: 2.6mm; }
+    .sum-meta { font-size: 8pt; margin-top: 1.3mm; }
+    .sheet-objs { padding: 3mm 0 0; gap: 2.2mm; }
+    .so-head { padding-bottom: .6mm; }
+    .o-badge { font-size: 7pt; height: 4.2mm; min-width: 6mm; border-radius: 1.2mm; }
+    .so-title { font-size: 11.5pt; }
+    .so-pct { font-size: 12pt; }
+    .kr-line { padding: 1.05mm 0; grid-template-columns: 8.5mm minmax(0, 1fr) 27mm; gap: 2mm; }
+    .kr-code { font-size: 7pt; }
+    .kr-title { font-size: 9pt; line-height: 1.3; }
+    .kr-meta { font-size: 7pt; }
+    .kr-pct { font-size: 7pt; }
+    .kr-bar { height: 1.3mm; }
+    .mx { padding-top: 2.4mm; }
+    .mx-head { margin-bottom: 1.2mm; }
+    .mx-title { font-size: 10.5pt; }
+    .mx-legend { font-size: 7pt; }
+    .lg { width: 2.8mm; height: 2.8mm; }
+    .lg-on { line-height: 2.8mm; font-size: 5.5pt; }
+    .mx-scroll { overflow: visible !important; }
+    .mx-table { min-width: 0 !important; border-spacing: 1px; }
+    .mx-table thead th { font-size: 6.4pt; padding-bottom: .8mm; }
+    .mx-table thead th .wk { font-size: 6.6pt; }
+    .mx-table thead th .wd { font-size: 5.6pt; }
+    .mx-table thead th.mx-label { font-size: 5.6pt; }
+    .mx-rowlabel { font-size: 6.6pt; }
+    .mx-cell { height: 3.6mm; border-radius: .8mm; }
+    .mx-cell .mk { font-size: 6.5pt; }
+    .sheet-foot { font-size: 6.8pt; margin-top: 2.4mm; padding-top: 1.2mm; }
+    .so-title.is-placeholder, .kr-title.is-placeholder, .sheet-by .v.is-empty { color: #666; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<a class="launch" href="#resources">
+  <span class="launch-inner wrap">
+    <span aria-hidden="true">🎉</span>
+    <span data-i18n="band.text">Launch Special — 50% Off Naengsu Studio Guides</span>
+    <span class="launch-code"><span data-i18n="band.codePrefix">Code</span> <code>LAUNCH50</code> <span data-i18n="band.auto">auto-applied</span></span>
+    <span class="launch-arrow" aria-hidden="true">→</span>
+  </span>
+</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic" aria-label="Naengsu Studio — hub">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#1c1a17"/>
+        <path d="M16 38c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#e9e2d3" stroke-width="4" stroke-linecap="round"/>
+        <path d="M16 27c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#8fa585" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Naengsu Studio</span>
+      <span class="brand-ko" lang="ko">냉수 스튜디오</span>
+      <span class="tool-badge">Tool 05</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#builder" data-i18n="nav.builder">Builder</a>
+      <a href="#resources" data-i18n="nav.resources">Resources</a>
+      <a class="nav-hub" href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener" data-i18n="nav.hub">Hub ↗</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language" data-i18n-aria="nav.langAria">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="false">한</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="wrap" style="padding: 0;">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Naengsu Studio · Free micro tool 05</p>
+      <h1 data-i18n-html="hero.title">A 90-day OKR roadmap <em>on one A4 page.</em></h1>
+      <p class="lede" data-i18n="hero.lede">Pick a 90-day quarter or any start date, then write up to three Objectives and three Key Results each. Move the progress sliders, add an owner and a milestone, and tick the twelve weekly checkpoints in the Gantt matrix. Print the whole quarter on one clean A4 page or export JSON and CSV. Everything stays in your browser.</p>
+      <div class="hero-pills">
+        <span class="hero-pill" data-i18n="hero.pill1">3 objectives · 9 key results</span>
+        <span class="hero-pill" data-i18n="hero.pill2">Q1–Q4 90-day window</span>
+        <span class="hero-pill" data-i18n="hero.pill3">12-week Gantt &amp; check-ins</span>
+        <span class="hero-pill" data-i18n="hero.pill4">EN / 한 live toggle</span>
+        <span class="hero-pill" data-i18n="hero.pill5">A4 print · JSON · CSV</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#builder" data-i18n="hero.cta1">Open the builder</a>
+        <button class="btn btn-outline" type="button" id="heroPrintBtn" data-i18n="prev.print">🖨️ Print / Save as PDF</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ad slot 1 · top leaderboard (empty = hidden). Paste a responsive AdSense unit inside later. -->
+  <div class="wrap ad-slot" id="ad-slot-top" aria-hidden="true"></div>
+
+  <!-- ================= 01 · BUILDER ================= -->
+  <section class="block" id="builder" aria-labelledby="builder-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker" data-i18n="ed.kicker">01 — Builder</p>
+        <h2 id="builder-title" data-i18n-html="ed.title">Pick a quarter. <em>Make it measurable.</em></h2>
+        <p class="section-sub" data-i18n="ed.sub">A calm, one-page OKR roadmap for the next 90 days. Set the quarter, load a ready-made example or write your own Objectives and Key Results, then drag the progress sliders and tick the weekly check-ins. The sheet on the right updates live and prints on a single A4 page.</p>
+      </div>
+
+      <div class="tracker-grid">
+        <!-- ============ Controls ============ -->
+        <div class="controls card" id="controls">
+          <div class="field-group">
+            <p class="group-label" id="qLabel" data-i18n="step.quarter">1 · 90-day window</p>
+            <div class="q-row">
+              <div>
+                <label class="field-label" for="yearSelect" data-i18n="q.year">Year</label>
+                <select id="yearSelect" class="select-input"></select>
+              </div>
+              <div>
+                <label class="field-label" for="startInput" data-i18n="q.startLabel">Start date</label>
+                <input id="startInput" class="text-input" type="date">
+              </div>
+            </div>
+            <div class="quarter-grid" id="quarterGrid" role="group" aria-labelledby="qLabel">
+              <button class="quarter-btn" type="button" data-quarter="Q1" aria-pressed="true"><span class="q-name">Q1</span><span class="q-range" data-i18n="q.rangeQ1">Jan–Mar</span></button>
+              <button class="quarter-btn" type="button" data-quarter="Q2" aria-pressed="false"><span class="q-name">Q2</span><span class="q-range" data-i18n="q.rangeQ2">Apr–Jun</span></button>
+              <button class="quarter-btn" type="button" data-quarter="Q3" aria-pressed="false"><span class="q-name">Q3</span><span class="q-range" data-i18n="q.rangeQ3">Jul–Sep</span></button>
+              <button class="quarter-btn" type="button" data-quarter="Q4" aria-pressed="false"><span class="q-name">Q4</span><span class="q-range" data-i18n="q.rangeQ4">Oct–Dec</span></button>
+            </div>
+            <p class="range-note" id="rangeNote">Jan 1 – Mar 31, 2027 · 90 days</p>
+            <div class="prep-row">
+              <label class="field-label" for="preparedInput"><span data-i18n="f.preparedLabel">Prepared by</span><span class="opt" data-i18n="f.optional">optional</span></label>
+              <input id="preparedInput" class="text-input" type="text" maxlength="40" autocomplete="off" placeholder="e.g., Minsoo Kim" data-i18n-ph="f.preparedPh">
+            </div>
+          </div>
+
+          <div class="field-group">
+            <p class="group-label" id="presetLabel" data-i18n="step.presets">2 · Example presets</p>
+            <div class="preset-grid" id="presetGrid" role="group" aria-labelledby="presetLabel">
+              <button class="preset-btn" type="button" data-preset="work" aria-pressed="false">
+                <span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="17" height="12.5" rx="2.2"/><path d="M9 7V5.2A1.7 1.7 0 0 1 10.7 3.5h2.6A1.7 1.7 0 0 1 15 5.2V7M3.5 12.2h17M11 12.2v2.6h2v-2.6"/></svg></span>
+                <span class="p-text"><span class="p-name">Employee · work results</span><span class="p-blurb">Quarter project · work habits · growth</span></span>
+              </button>
+              <button class="preset-btn" type="button" data-preset="creator" aria-pressed="false">
+                <span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5 14.5 9l2.5 2.5L6.5 22z" transform="translate(0 -2)"/><path d="m13.5 8.5 2.5 2.5M16.5 5.5l2 2M19 3l.6 1.9L21.5 5.5l-1.9.6L19 8l-.6-1.9L16.5 5.5l1.9-.6z"/></svg></span>
+                <span class="p-text"><span class="p-name">Creator · side hustle</span><span class="p-blurb">Content · one new product · calm 6-hour week</span></span>
+              </button>
+              <button class="preset-btn" type="button" data-preset="growth" aria-pressed="false">
+                <span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5-3.6-7.5-7-7.5-11A4.5 4.5 0 0 1 12 7.6 4.5 4.5 0 0 1 19.5 10c0 4-3 7.4-7.5 11z"/><path d="M12 11v6M9.5 13.5h5"/></svg></span>
+                <span class="p-text"><span class="p-name">Growth · health</span><span class="p-blurb">Movement · reading · money &amp; people</span></span>
+              </button>
+            </div>
+            <p class="brush-hint" data-i18n="ed.presetHint">One click fills a complete example roadmap — edit anything after.</p>
+          </div>
+
+          <div class="field-group">
+            <div class="obj-head-row">
+              <p class="group-label" id="objLabel" data-i18n="step.objectives">3 · Objectives &amp; key results</p>
+              <span class="obj-count" id="objCount">3 / 3</span>
+            </div>
+            <div id="objList" class="obj-list"></div>
+            <button class="mini-btn add-obj" type="button" id="addObjBtn" data-i18n="ed.addObj">+ Add objective</button>
+            <p class="brush-hint" data-i18n="ed.objHint">Up to 3 objectives, 3 key results each. Weekly check-ins are ticked in the 12-week matrix on the sheet.</p>
+          </div>
+
+          <div class="controls-foot">
+            <p class="save-note" aria-live="polite">✓ <span id="saveText">Saved automatically</span></p>
+            <div class="field-tools">
+              <button class="mini-btn" type="button" id="resetBtn" data-i18n="ed.reset">Reset</button>
+            </div>
+          </div>
+          <p class="sr-only" id="liveNote" aria-live="polite"></p>
+        </div>
+
+        <!-- ============ Preview column ============ -->
+        <div class="preview-col">
+          <div class="preview-top">
+            <div>
+              <p class="preview-kicker" data-i18n="prev.kicker">Live preview</p>
+              <p class="preview-meta" id="previewMeta"><strong>Q1 2027</strong> · <span id="previewMetaText">3 objectives · 9 key results</span></p>
+            </div>
+            <div class="preview-actions">
+              <button class="btn btn-sm btn-outline" type="button" id="exportJsonBtn" data-i18n="prev.exportJson">Export JSON</button>
+              <button class="btn btn-sm btn-outline" type="button" id="exportCsvBtn" data-i18n="prev.exportCsv">Export CSV</button>
+              <button class="btn btn-sm btn-dark" type="button" id="printBtn" data-i18n="prev.print">🖨️ Print / Save as PDF</button>
+            </div>
+          </div>
+
+          <!-- ===== The OKR sheet (also the A4 print page) ===== -->
+          <article class="sheet" id="sheet" aria-label="90-day OKR roadmap sheet">
+            <div class="sheet-accent" aria-hidden="true"></div>
+            <div id="sheetInner"></div>
+          </article>
+
+          <!-- ===== Stats / how ===== -->
+          <div class="side-grid">
+            <div class="side-card">
+              <h3 data-i18n="stats.title">This quarter</h3>
+              <div class="week-stats">
+                <div><span class="stat-num" id="statOverall">0%</span><span class="stat-label" data-i18n="stats.overall">Overall</span></div>
+                <div><span class="stat-num" id="statCheckins">0</span><span class="stat-label" data-i18n="stats.checkins">Check-ins</span></div>
+                <div><span class="stat-num" id="statKrs">9</span><span class="stat-label" data-i18n="stats.krs">Key results</span></div>
+              </div>
+              <p class="fine-print" data-i18n="stats.note">Counted from your key results and weekly check-ins. Saved only in this browser.</p>
+            </div>
+            <div class="side-card" id="how">
+              <h3 data-i18n="how.title">How to use it</h3>
+              <ol class="steps">
+                <li data-i18n="how.step1">Pick Q1–Q4 or type any start date — the 90-day window and the 12 weekly columns update automatically.</li>
+                <li data-i18n="how.step2">Load an example preset or write up to three Objectives, each with three Key Results, an owner, a milestone, a week range and a progress slider.</li>
+                <li data-i18n="how.step3">Click the cells in the 12-week matrix to mark weekly check-ins, then print the one-page A4 sheet or export JSON / CSV.</li>
+              </ol>
+              <p class="fine-print" data-i18n="how.tip">Print tip: turn off “Headers and footers” in your browser’s print dialogue for the cleanest page. Everything you type is saved only in this browser.</p>
+            </div>
+          </div>
+
+          <!-- Ad slot 2 · sidebar (empty = hidden). Paste a responsive AdSense unit inside later. -->
+          <div class="ad-slot" id="ad-slot-side" aria-hidden="true"></div>
+
+          <div class="done-cta">
+            <div class="done-copy">
+              <p class="done-title" data-i18n="done.title">Quarter set. Now make it a weekly habit.</p>
+              <p class="done-sub" data-i18n="done.sub">Our free habit tracker and 2027 planners pair with this 90-day roadmap. Every Gumroad guide is 50% off with LAUNCH50.</p>
+            </div>
+            <div class="done-actions">
+              <a class="btn btn-sm btn-outline" href="https://aniag8043-debug.github.io/habit-tracker/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener" data-i18n="done.cta1">Free Habit Tracker →</a>
+              <a class="btn btn-sm btn-gold" href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener" data-i18n="done.cta2">Gumroad · 50% off →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ad slot 3 · inline (empty = hidden). Paste a responsive AdSense unit inside later. -->
+  <div class="wrap ad-slot" id="ad-slot-inline" aria-hidden="true"></div>
+
+  <!-- ================= 02 · RESOURCES ================= -->
+  <section class="block" id="resources" aria-labelledby="resources-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker" data-i18n="res.kicker">02 — Keep going</p>
+        <h2 id="resources-title" data-i18n-html="res.title">Free to start. <em>Calm upgrades</em> if you want more.</h2>
+        <p class="section-sub" data-i18n="res.sub">Everything below is a real, live Naengsu Studio item: free Notion and Gumroad starters, our other free browser tools, 50%-off Gumroad guides with LAUNCH50 (auto-applied in these links), two live books on Amazon, and the NaengsuStudio Etsy shop through our Share &amp; Save link.</p>
+      </div>
+
+      <h3 class="res-group-title" data-i18n="res.freeTitle">Free starters</h3>
+      <div class="grid-free">
+        <article class="card res-card">
+          <span class="tag" data-i18n="free1.badge">Notion · Free</span>
+          <h3 data-i18n="free1.title">2027 Weekly OS — Korean Lite</h3>
+          <p data-i18n="free1.desc">A one-page weekly OS plus 3 AI prompts — the Korean taster, ready to duplicate in Notion.</p>
+          <a class="card-cta" href="https://instinctive-cosmonaut-d07.notion.site/2027-1-OS-AI-3-Lite-d404392b4ec883e991dd81c84e8ee46b?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free1.cta">Duplicate on Notion</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card res-card">
+          <span class="tag gold" data-i18n="free2.badge">Gumroad · $0+</span>
+          <h3 data-i18n="free2.title">Free Starter Kit · 10 pages</h3>
+          <p data-i18n="free2.desc">A sampler of the planner and prompt packs — pay $0+ and keep it.</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/free-starter-kit?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free2.cta">Get the free kit</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card res-card">
+          <span class="tag gold" data-i18n="free3.badge">Gumroad · $0+ · New</span>
+          <h3 data-i18n="free3.title">2027 Monday Reset &amp; 3-Line Meeting Summary Pack</h3>
+          <p data-i18n="free3.desc">A 12-page A4 printable: a 20-minute Monday reset, weekly timeblock, 3-line meeting summary and 5 AI prompts.</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/monday-reset-meeting-pack?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free3.cta">Get the free pack</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card res-card">
+          <span class="tag gold" data-i18n="free4.badge">Free tool 01 · EN / 한</span>
+          <h3 data-i18n="free4.title">2027 AI Prompt Builder &amp; Weekly Checklist</h3>
+          <p data-i18n="free4.desc">Our first free browser tool: build work prompts and print a one-page weekly focus sheet.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/prompt-builder/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free4.cta">Open the free tool</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card res-card">
+          <span class="tag gold" data-i18n="free5.badge">Free tool 02 · EN / 한</span>
+          <h3 data-i18n="free5.title">2027 Habit &amp; Goal Tracker — A4 PDF</h3>
+          <p data-i18n="free5.desc">Weekly, monthly and 12-week habit sheets with a live A4 preview and JSON / CSV export.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/habit-tracker/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free5.cta">Open the free tool</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card res-card">
+          <span class="tag gold" data-i18n="free6.badge">Free tool 03 · EN / 한</span>
+          <h3 data-i18n="free6.title">2027 Weekly Timeblock &amp; Meeting 3-Line Summary</h3>
+          <p data-i18n="free6.desc">Block the week 08:00–20:00 and wrap any meeting in three lines — one-page A4 PDF.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/weekly-timeblock/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free6.cta">Open the free tool</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card res-card">
+          <span class="tag gold" data-i18n="free7.badge">Free tool 04 · EN / 한</span>
+          <h3 data-i18n="free7.title">Work Email &amp; Polite Decline Generator</h3>
+          <p data-i18n="free7.desc">Six work situations and four tones — a ready-to-send subject and body in 10 seconds, printed as a clean A4 letter.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/work-email-builder/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free7.cta">Open the free tool</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card res-card">
+          <span class="tag" data-i18n="free8.badge">Hub · All in one</span>
+          <h3 data-i18n="free8.title">Naengsu Studio 2027 Hub</h3>
+          <p data-i18n="free8.desc">Every free tool, guide, planner and store link on one calm page.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="free8.cta">Open the hub</span> <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <div class="res-group-head">
+        <h3 class="res-group-title" data-i18n="res.paidTitle">Digital guides &amp; packs</h3>
+        <span class="pill"><span data-i18n="res.paidPill">50% off</span> · <code>LAUNCH50</code></span>
+      </div>
+      <div class="grid-paid">
+        <!-- Bundle (featured) -->
+        <article class="product product-bundle">
+          <div class="product-media">
+            <img src="assets/cover-7-all-in-one-bundle.jpg" alt="The All-in-One 2027 Master Bundle — six Naengsu Studio products" width="800" height="450" loading="lazy">
+            <span class="sale-flag" data-i18n="paid.bundleBadge">Best value · All 6 products</span>
+          </div>
+          <div class="product-body">
+            <h3>2027 All-in-One Productivity &amp; AI Master Bundle</h3>
+            <p class="sub" data-i18n="paid.bundleSub">$63 value → $19.50 with LAUNCH50</p>
+            <p class="desc" data-i18n="paid.bundleDesc">The Minimalist Planner, 30 AI Prompts, Second Brain &amp; Life OS, Executive AI Prompt Bible and both kawaii planner packs — one ZIP, instant download.</p>
+            <div class="product-cta">
+              <div class="price"><s>$63 value</s><s>$39</s><span class="now">$19.50</span><span class="off">−69%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/all-in-one-2027-bundle?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="paid.bundleCta">Get the bundle</span> <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> <span data-i18n="paid.autoShort">applied automatically at checkout</span></p>
+          </div>
+        </article>
+
+        <!-- Minimalist Planner -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-1-minimalist-planner.jpg" alt="2027 Minimalist Daily and Weekly Planner cover and sample pages" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <h3>2027 Minimalist Daily &amp; Weekly Planner</h3>
+            <p class="sub" data-i18n="paid.planSub">30-page A4 &amp; iPad PDF · printable</p>
+            <p class="desc" data-i18n="paid.planDesc">A gentle 2027 structure: monthly spreads, weekly and daily time-blocks and habit trackers — the full-year companion to this sheet.</p>
+            <div class="product-cta">
+              <div class="price"><s>$9</s><span class="now">$4.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/2027-minimalist-planner?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="paid.get">Get it</span> <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> <span data-i18n="paid.autoShort">applied automatically at checkout</span></p>
+          </div>
+        </article>
+
+        <!-- 30 AI Prompts -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-2-ai-prompts-30.jpg" alt="30 High-Impact AI Prompts for Busy Professionals booklet and prompt pages" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <h3>30 High-Impact AI Prompts for Busy Professionals</h3>
+            <p class="sub" data-i18n="paid.promptsSub">38-page PDF + copy-paste Markdown</p>
+            <p class="desc" data-i18n="paid.promptsDesc">Thirty copy-paste prompts for email, meetings, reports, analysis, planning and content.</p>
+            <div class="product-cta">
+              <div class="price"><s>$7</s><span class="now">$3.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/30-ai-prompts-busy-professionals?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="paid.get">Get it</span> <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> <span data-i18n="paid.autoShort">applied automatically at checkout</span></p>
+          </div>
+        </article>
+
+        <!-- Second Brain & Life OS -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-3-second-brain-life-os.jpg" alt="2027 Second Brain and Life OS linked PDF system and database templates" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <h3>2027 Second Brain &amp; Life OS</h3>
+            <p class="sub" data-i18n="paid.sbSub">46-page linked PDF + 12 databases + 12 templates · English</p>
+            <p class="desc" data-i18n="paid.sbDesc">A calm Notion-style life OS: goals, projects, reviews and 9 trackers — the full-year companion to this sheet.</p>
+            <div class="product-cta">
+              <div class="price"><s>$12</s><span class="now">$6.00</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/2027-second-brain-life-os?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="paid.get">Get it</span> <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> <span data-i18n="paid.autoShort">applied automatically at checkout</span></p>
+          </div>
+        </article>
+
+        <!-- Executive AI Prompt Bible -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-4-executive-ai-prompt-bible.jpg" alt="Executive AI Prompt Bible booklet and prompt pages on a walnut desk" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <h3>Executive AI Prompt Bible</h3>
+            <p class="sub" data-i18n="paid.execSub">60-page PDF + Markdown + CSV · English</p>
+            <p class="desc" data-i18n="paid.execDesc">50 executive-grade prompts for reports, proposals, strategy and meetings.</p>
+            <div class="product-cta">
+              <div class="price"><s>$15</s><span class="now">$7.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/executive-ai-prompt-bible?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="paid.get">Get it</span> <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> <span data-i18n="paid.autoShort">applied automatically at checkout</span></p>
+          </div>
+        </article>
+
+        <!-- New Year & Spring Pack -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-8-new-year-spring-planner.jpg" alt="2027 New Year and Spring GoodNotes sticker and planner pack cover" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <h3>2027 New Year &amp; Spring GoodNotes Sticker + Planner Pack</h3>
+            <p class="sub" data-i18n="paid.springSub">30-page A4 colour planner + 18 transparent PNG stickers</p>
+            <p class="desc" data-i18n="paid.springDesc">A seasonal 2027 planner for GoodNotes or print — January to June spreads plus 18 watercolour stickers.</p>
+            <div class="product-cta">
+              <div class="price"><s>$9</s><span class="now">$4.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/new-year-spring-2027-planner?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="paid.get">Get it</span> <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> <span data-i18n="paid.autoShort">applied automatically at checkout</span></p>
+          </div>
+        </article>
+
+        <!-- 4K Wallpaper & Backdrop Pack -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-9-wallpaper-backdrop-pack.jpg" alt="2027 4K Minimalist and Tech Wallpaper and Presentation Backdrop Pack cover" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <h3>2027 4K Minimalist &amp; Tech Wallpaper + Presentation Backdrop Pack (50 Images)</h3>
+            <p class="sub" data-i18n="paid.bgSub">50 JPG backgrounds · 30 ultrawide 16:9 + 20 square</p>
+            <p class="desc" data-i18n="paid.bgDesc">Clean 4K backgrounds for slides, Notion covers and video calls — five themes with no text or watermark.</p>
+            <div class="product-cta">
+              <div class="price"><s>$7</s><span class="now">$3.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/4k-wallpaper-backdrop-pack?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="paid.get">Get it</span> <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> <span data-i18n="paid.autoShort">applied automatically at checkout</span></p>
+          </div>
+        </article>
+      </div>
+      <p class="store-more"><a href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic#products" target="_blank" rel="noopener" data-i18n="paid.allCta">See everything on the hub →</a></p>
+
+      <h3 class="res-group-title" data-i18n="res.booksTitle">Books &amp; printable planners</h3>
+      <div class="grid-books">
+        <!-- Amazon -->
+        <div class="book-col">
+          <div class="book-col-head">
+            <h3>Amazon</h3>
+            <span class="status live" data-i18n="res.amazonHead">Live · 2</span>
+          </div>
+          <p class="book-sub" data-i18n="res.amazonSub">Kindle eBook · Paperback</p>
+          <ul class="book-list">
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a href="https://www.amazon.com/dp/B0HX4DQXVJ?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">Executive AI Prompt Bible</a></p>
+                <span class="book-price">$7.99</span>
+              </div>
+              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span data-i18n="book.am1meta">50 prompts for reports, proposals, strategy &amp; meetings</span></div>
+              <a class="book-buy" href="https://www.amazon.com/dp/B0HX4DQXVJ?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="res.viewAmazon">View on Amazon</span> <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a href="https://www.amazon.com/dp/B0HX4LBDPH?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Minimalist Daily &amp; Weekly Planner</a></p>
+                <span class="book-price">$14.99</span>
+              </div>
+              <div class="book-meta"><span class="fmt paper">Paperback</span><span data-i18n="book.am2meta">134 pages · US Letter 8.5 × 11 · ASIN B0HX4LBDPH</span></div>
+              <a class="book-buy" href="https://www.amazon.com/dp/B0HX4LBDPH?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="res.viewAmazon">View on Amazon</span> <span aria-hidden="true">→</span></a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Etsy · Share & Save -->
+        <div class="book-col">
+          <div class="book-col-head">
+            <h3>Etsy <span lang="ko" style="font-family: var(--sans); font-size: 14px; color: var(--muted); font-weight: 500;">NaengsuStudio</span></h3>
+            <span class="status live" data-i18n="res.etsyHead">Live · 6</span>
+          </div>
+          <p class="book-sub"><a href="https://naengsustudio.etsy.com/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">naengsustudio.etsy.com</a> · <span data-i18n="res.etsySub">printable PDF planners &amp; digital packs — Share &amp; Save link</span></p>
+          <ul class="book-list">
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a href="https://naengsustudio.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Minimalist Daily and Weekly Planner</a></p>
+                <span class="book-price">$8.90</span>
+              </div>
+              <div class="book-meta"><span class="fmt paper">Printable PDF</span><span data-i18n="book.et1meta">30 pages · A4 · print at home or on an iPad</span></div>
+              <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="res.viewEtsy">View on Etsy</span> <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a href="https://naengsustudio.etsy.com/listing/4646134358/4k-wallpaper-presentation-backdrop-pack?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">4K Wallpaper &amp; Presentation Backdrop Pack</a></p>
+                <span class="book-price">$9.90</span>
+              </div>
+              <div class="book-meta"><span class="fmt">50 images</span><span data-i18n="book.et2meta">30× 16:9 + 20× 1:1 JPG · commercial use</span></div>
+              <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4646134358/4k-wallpaper-presentation-backdrop-pack?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="res.viewEtsy">View on Etsy</span> <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a href="https://naengsustudio.etsy.com/listing/4646145510/2027-new-year-spring-digital-stickers-18?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">2027 New Year &amp; Spring Digital Stickers (18 PNG)</a></p>
+                <span class="book-price">$4.90</span>
+              </div>
+              <div class="book-meta"><span class="fmt">18 PNG</span><span data-i18n="book.et3meta">transparent stickers · 1024 px</span></div>
+              <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4646145510/2027-new-year-spring-digital-stickers-18?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="res.viewEtsy">View on Etsy</span> <span aria-hidden="true">→</span></a>
+            </li>
+          </ul>
+          <p class="books-note" data-i18n="res.etsyNote">More planner and sticker packs are in the same shop.</p>
+          <a class="book-buy shop" href="https://naengsustudio.etsy.com/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener"><span data-i18n="res.viewEtsyShop">Visit the Etsy shop</span> <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="store-band">
+        <div>
+          <p class="store-title" data-i18n="band2.title">Everything above is free. The guides keep the lights on.</p>
+          <p class="store-sub" data-i18n="band2.sub">One-time purchases, instant download — 50% off with LAUNCH50, applied automatically through these links.</p>
+        </div>
+        <a class="btn btn-outline" href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic#products" target="_blank" rel="noopener" data-i18n="band2.cta">See all products on the hub →</a>
+      </div>
+
+      <div class="quiet-cta" aria-labelledby="quietTitle">
+        <p class="quiet-title" id="quietTitle" data-i18n="quiet.title">A quiet corner — more from Naengsu Studio</p>
+        <div class="quiet-links">
+          <a href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">🧰 <span data-i18n="quiet.hub">Free web tool hub · aniag8043-debug.github.io</span> ↗</a>
+          <a href="https://naengsustudio.etsy.com/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">🛍️ <span data-i18n="quiet.etsy">Etsy shop · naengsustudio.etsy.com</span> ↗</a>
+          <a href="https://www.amazon.com/dp/B0HX4DQXVJ?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">📚 <span data-i18n="quiet.amazon1">Amazon · Executive AI Prompt Bible</span> ↗</a>
+          <a href="https://www.amazon.com/dp/B0HX4LBDPH?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">📚 <span data-i18n="quiet.amazon2">Amazon · 2027 Minimalist Daily &amp; Weekly Planner</span> ↗</a>
+          <a href="https://aniag7.gumroad.com/l/monday-reset-meeting-pack?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">🎁 <span data-i18n="quiet.gumroad">Gumroad · Monday Reset Pack (free, $0+)</span> ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic" aria-label="Naengsu Studio — hub">
+          <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#1c1a17"/>
+            <path d="M16 38c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#e9e2d3" stroke-width="4" stroke-linecap="round"/>
+            <path d="M16 27c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#8fa585" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-name">Naengsu Studio</span>
+          <span class="brand-ko" lang="ko">냉수 스튜디오</span>
+        </a>
+        <p data-i18n="footer.tagline">Calm 2027 systems &amp; practical AI workflows — made in South Korea. Free micro tools, Notion templates and calm planners from one shelf.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://aniag8043-debug.github.io/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Hub</a>
+        <a href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">Gumroad</a>
+        <a href="https://naengsustudio.etsy.com/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">Etsy Shop</a>
+        <a href="https://github.com/aniag8043-debug/2027-ai-prompt-os-starter?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://naengsustudio.substack.com/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">Substack</a>
+        <a href="https://www.youtube.com/@naengsu-ai" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://velog.io/@naengsustudio?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">Velog</a>
+        <a href="https://www.pinterest.com/aniag8043/?utm_source=webtool5&amp;utm_medium=organic" target="_blank" rel="noopener">Pinterest</a>
+      </nav>
+    </div>
+
+    <div class="ai-note" data-i18n-html="footer.ai"><strong>AI disclosure.</strong> Naengsu Studio tools, templates, articles and this page were drafted and edited with the help of an AI assistant (Pickle AI assistant), and directed and reviewed by the publisher.</div>
+    <p class="privacy-note" data-i18n="footer.privacy">Private by design: your roadmap stays in this browser's local storage. No account, no server, no tracking.</p>
+
+    <div class="footer-bottom">
+      <span>© 2026 Naengsu Studio · <span lang="ko">냉수 스튜디오</span> · <code>aniag8043-debug.github.io/okr-roadmap</code></span>
+      <span data-i18n="footer.made">Made with care — and a little AI.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
